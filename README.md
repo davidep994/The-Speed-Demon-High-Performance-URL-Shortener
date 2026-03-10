@@ -76,5 +76,5 @@ Endpoints Principales:
 ---
 
 🧑‍💻 Autor
-David - Backend Engineer especializado en sistemas escalables.
+Davide - Backend Engineer especializado en sistemas escalables.
 "Construyendo el futuro, un milisegundo a la vez."
