@@ -1,0 +1,24 @@
+server:
+  port: 9999
+
+spring:
+  application:
+    name: url-shortener
+
+  # Conexión a PostgreSQL (Almacenamiento permanente)
+  datasource:
+    url: jdbc:postgresql://localhost:5434/speed_db
+    username: speed_user
+    password: speed_password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+  # Conexión a Redis (Caché ultrarrápida)
+  data:
+    redis:
+      host: localhost
+      port: 6379

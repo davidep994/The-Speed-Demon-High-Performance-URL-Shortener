@@ -1,0 +1,40 @@
+{
+  "info": {
+    "_postman_id": "10a2a372-0fa5-48b6-9628-be4a618cd847",
+    "name": "URL Shortener",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48505735"
+  },
+  "item": [
+    {
+      "name": "Shortener",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"url\": \"https://www.google.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:9999/api/v1/shorten",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "9999",
+          "path": [
+            "api",
+            "v1",
+            "shorten"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

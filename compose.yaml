@@ -1,0 +1,16 @@
+services:
+  speed-db:
+    image: postgres:16-alpine
+    container_name: speed-postgres
+    ports:
+      - "5434:5432"
+    environment:
+      POSTGRES_USER: speed_user
+      POSTGRES_PASSWORD: speed_password
+      POSTGRES_DB: speed_db
+
+  speed-cache:
+    image: redis:7-alpine
+    container_name: speed-redis
+    ports:
+      - "6379:6379"
